@@ -3,7 +3,7 @@
 Here's how to get started
 
 0. **Print out or open the manual** `Documentation/user.pdf`
-0. Make sure you are using GCC 4.8 or higher, as the code requires the C++11 random libraries
+0. Make sure you are using GCC 4.8 or higher, as the code requires the C++11 random libraries. If you are working in the School of Physics at USYD, [follow these instructions](https://github.com/BrainDynamicsUSYD/neurofield/wiki/Getting-GCC-in-Physics)
 0. Open a terminal, go into the `neurofield` folder, and type `make` to build the project
 0. Do a test run
 
