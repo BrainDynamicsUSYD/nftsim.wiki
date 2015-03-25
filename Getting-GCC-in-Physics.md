@@ -24,4 +24,6 @@ at the end of your file.
 
 ### bash
 
-If you are using bash, you have probably done so by special request to Seb. Source `~jpal8929/.local/bin/source.bash` to add the relevant folders to your path
+**YOU DO NOT NEED THIS** unless you have _already talked to Seb about this YOURSELF_
+
+ `~jpal8929/.local/bin/source.bash`
