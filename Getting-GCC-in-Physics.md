@@ -1,5 +1,3 @@
-# Getting GCC in Physics
-
 The current distribution of RHEL6 on the School of Physics computers has an older version of GCC that does not support the C++11 standard features. Binaries for a newer version of GCC, along with a number of other programs, are available from other Physics users. You simply need to add a single line to your .cshrc or .bashrc depending on your shell.
 
 ---
