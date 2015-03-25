@@ -6,13 +6,17 @@ The current distribution of RHEL6 on the School of Physics computers has an olde
 
 If you aren't sure what shell you have, you are probably using `csh`. Copy the following command into a terminal and run it _once_. 
 
-    echo "source /suphys/jpal8929/.local/bin/source.csh" >> ~/.cshrc
+    echo "source ~jpal8929/.local/bin/source.csh" >> ~/.cshrc
 
 Then open a new terminal window and type `which gcc` - you should see
 
+    > which gcc
+    /suphys/jpal8929/.local/bin/gcc
+
+
 **If this does not work**, open the file `~/.cshrc` in your text editor and make sure that you have the line
 
-    source /suphys/jpal8929/.local/bin/source.csh
+    source ~jpal8929/.local/bin/source.csh
 
 at the end of your file.
 
@@ -20,4 +24,4 @@ at the end of your file.
 
 ### bash
 
-If you are using bash, you have probably done so by special request to Seb. Source `/suphys/jpal8929/.local/bin/source.bash` to add the relevant folders to your path
+If you are using bash, you have probably done so by special request to Seb. Source `~jpal8929/.local/bin/source.bash` to add the relevant folders to your path
