@@ -4,7 +4,7 @@ The Matlab analysis scripts have been developed on Linux, and occasionally teste
 
 Please refer to `User.pdf` in the documentation for a detailed description of available analysis routines.
 
-To generate the analytic spectrum for the corticothalamic model, you may need to compile `mex_ve_root.c`. To do this, within Matlab go into the `Matlab_structures` folder and type `mex mex_ve_root.c` in the Matlab command window. If you have any problems with this step, your mex compiler is probably not set up correctly and you will need to search for instructions on how to configure Matlab's mex compiler on your system. 
+To generate the analytic spectrum for the corticothalamic model, you may need to compile `mex_ve_root.c`. To do this, within Matlab go into the `Matlab_structures/+model` folder and type `mex mex_ve_root.c` in the Matlab command window. If you have any problems with this step, your mex compiler is probably not set up correctly and you will need to search for instructions on how to configure Matlab's mex compiler on your system. 
 
 ### Example usage of Matlab helper scripts
 
