@@ -1,6 +1,8 @@
-If you are unfamiliar with using GitHub, follow these instructions to download one of the repositories.
+If you are unfamiliar with using GitHub, follow these instructions to download one of the repositories. 
 
-##### Initial setup
+**If you are new to Git, please take some time to go through one of the [recommended tutorials](Git-tutorials)**
+
+### Initial setup
 
 If you have not added your SSH key to GitHub, follow these instructions to do this now:
 
@@ -29,7 +31,7 @@ If you have not added your SSH key to GitHub, follow these instructions to do th
 6. In the main panel, click on the button 'Add SSH key' on the right side of the screen
 7. Name your SSH key (whatever you like e.g., `Work desktop`) and paste the public key into the main text box. Click the 'Add key' button to save your key
 
-##### Downloading a repository
+### Downloading a repository
 
 To clone a Git repository, do the following:
 
@@ -44,5 +46,3 @@ To clone a Git repository, do the following:
         git clone git@github.com:BrainDynamicsUSYD/neurofield.git
 
 5. Git will now download the repository into a new folder called `neurofield` inside the current directory
-
-For further information on using Git, please refer to the [tutorial page](Git-tutorials)
