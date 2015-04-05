@@ -1,0 +1,1 @@
+&copy; Brain Dynamics Group, University of Sydney 2015
