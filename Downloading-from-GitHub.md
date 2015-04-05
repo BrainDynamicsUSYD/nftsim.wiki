@@ -29,3 +29,20 @@ If you have not added your SSH key to GitHub, follow these instructions to do th
 6. In the main panel, click on the button 'Add SSH key' on the right side of the screen
 7. Name your SSH key (whatever you like e.g., `Work desktop`) and paste the public key into the main text box. Click the 'Add key' button to save your key
 
+##### Downloading a repository
+
+To clone a Git repository, do the following:
+
+1. Go to the project page for the Git repository you want access to e.g. [https://github.com/BrainDynamicsUSYD/neurofield](https://github.com/BrainDynamicsUSYD/neurofield)
+2. In the panel on the right side of the screen, there is a small textbox with a title **HTTPS clone URL** or **SSH clone URL**. Underneath the text box, it says 'You can clone with HTTPS, SSH, or Subversion'. Click on 'SSH', and then copy the URL in the textbox. The URL looks like
+
+        git@github.com:BrainDynamicsUSYD/neurofield.git
+
+3. Open a terminal window, and navigate to the folder where you want to download the repository to e.g., your home directory.
+4. Type `git clone` and then paste the URL into the terminal window. So the complete command to download the NeuroField repository is
+
+        git clone git@github.com:BrainDynamicsUSYD/neurofield.git
+
+5. Git will now download the repository into a new folder called `neurofield` inside the current directory
+
+For further information on using Git, please refer to the [tutorial page](Git-tutorials)
