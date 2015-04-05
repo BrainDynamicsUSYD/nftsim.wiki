@@ -1,1 +1,0 @@
-A quick primer on setting up Git
