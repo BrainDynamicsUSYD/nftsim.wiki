@@ -7,13 +7,13 @@ The Matlab analysis scripts have been developed on Linux, and occasionally teste
 1. Go into the folder where you ran `git clone`, and add the `neurofield` folder to your Matlab path
 - To run the example configuration, you can use
 
-    x = nf.run('neurofield/Configs/example.conf')
+        x = nf.run('neurofield/Configs/example.conf')
 
     This will run NeuroField, create an output file `neurofield/Configs/example.output`, parse the output file using `nf.read()` and return the resulting struct.
 - You can calculate and plot the power spectrum using
 
-    [f,P] = nf.spatial_spectrum(x)
-    loglog(f,P)
+        [f,P] = nf.spatial_spectrum(x)
+        loglog(f,P)
 
 ### Programatically generating configuration files
 
