@@ -4,7 +4,7 @@ Here's how to get started
 
 1. Download a copy of NeuroField using `git`. If you haven't done this before, [follow these instructions.](Downloading-from-GitHub)
 - **Print out or open the manual** - it's in the Documentation folder
-- Make sure you are using GCC 4.8 or higher, as the code requires the C++11 random libraries. If you are working in the School of Physics at USYD, [follow these instructions](Getting-GCC-in-Physics)
+- Make sure you are using GCC 4.8 or higher, as the code requires the C++11 random libraries. If you are working in the School of Physics at USYD, [follow these instructions](https://github.com/BrainDynamicsUSYD/Documentation/wiki/Getting-GCC-in-Physics)
 - Want to use NeuroField on Windows or Mac OS? [Go here first.](Cross-platform-support)
 - Open a terminal, go into the `neurofield` folder, and type `make` to build the project. [Having trouble compiling?](Troubleshooting)
 - Do a test run
