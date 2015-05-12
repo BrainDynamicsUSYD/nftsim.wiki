@@ -9,7 +9,7 @@ Here's how to get started
 - Open a terminal, go into the `neurofield` folder, and type `make` to build the project. [Having trouble compiling?](Troubleshooting)
 - Do a test run
 
-        ./bin/NeuroField -i Configs/example.conf -o example.output
+        ./bin/neurofield -i Configs/example.conf -o example.output
 
    This will run the configuration file `example.conf` inside the `Configs` folder, and generate `example.output`. You should look at both of these in a text editor.
 - Congratulations, you have now used NeuroField! 
