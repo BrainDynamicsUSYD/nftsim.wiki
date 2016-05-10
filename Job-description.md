@@ -10,11 +10,14 @@
 ### Skills required: 
 Knowledge of C++; Matlab, experience with (partial) differential equations and knowledge of numerical methods to solve them. 
 
-### Task and Expected results: See list of issues
+### Task and Expected results: 
+See list of issues
 
-### Collaborator/Mentor: Dr Paula Sanz-Leon
+### Collaborator/Mentor: 
+Dr Paula Sanz-Leon
 
-### Duration: (at least) 6 months
+### Duration: 
+(at least) 6 months
 
 If you learned to write excellent code for scientific research and love being challenged, we'd be happy to have a chat with you. 
 
