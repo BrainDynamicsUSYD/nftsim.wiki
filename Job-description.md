@@ -9,7 +9,7 @@ Reference no. xxxxx
 
 Part-time, up to 500 hours, with further offers available subject to progress and funding. Remuneration package: up to $54.61 (gross hourly rate) according to the University's casual rates for a Higher Education Officer Level 6, Step 1. 
 
-The successful applicant will work in the Brain Dynamics Group of Professor Peter Robison in collaboration with Dr Paula Sanz-Leon to work on the development and further advancement of a scientific software to simulate the electrical activity of neural tissue. The numerical simulations of neural fields allow for the study of multiscale, emergent, nonlinear, and critical phenomena in the brain when theoretical analysis become untractable. The current code is already mature piece of software. However, it still needs refinement and refactoring, exhaustive testing and detailed technical documentation. New features also need to be incorporated in the future.
+The successful applicant will work in the Brain Dynamics Group of Professor Peter Robinson in collaboration with Dr Paula Sanz-Leon to work on the development and further advancement of a scientific software to simulate the electrical activity of neural tissue. The numerical simulations of neural fields allow for the study of multiscale, emergent, nonlinear, and critical phenomena in the brain when theoretical analysis become untractable. The current code is already mature piece of software. However, it still needs refinement and refactoring, exhaustive testing and detailed technical documentation. New features also need to be incorporated in the future.
 
 
 ## Essential criteria include:
