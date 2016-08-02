@@ -4,17 +4,14 @@ Complex Systems Group
 
 ARC Centre of Excellence for Integrative Brain Function
 
-Reference no. xxxxx
-
-
-Part-time, up to 500 hours, with further offers available subject to progress and funding. Remuneration package: up to $54.61 (gross hourly rate) according to the University's casual rates for a Higher Education Officer Level 6, Step 1. 
+Casual staff, up to 20h a week for 6 months. Remuneration package: from $43.88 up to $54.61 (loaded hourly rate) depending on qualifications.  Further offers available subject to progress and funding. 
 
 The successful applicant will work in the Brain Dynamics Group of Professor Peter Robinson in collaboration with Dr Paula Sanz-Leon to work on the development and further advancement of a scientific software to simulate the electrical activity of neural tissue. The numerical simulations of neural fields allow for the study of multiscale, emergent, nonlinear, and critical phenomena in the brain when theoretical analysis become intractable. The current code is already mature piece of software. However, it still needs refinement, exhaustive testing and detailed technical documentation. New features also need to be incorporated in the future.
 
 
 ## Essential criteria include:
 
-+ an undergraduate major computer science, physics, applied mathematics, engineering, or allied field; with experience in  (biological) physical modelling. 
++ an undergraduate major in computer science, physics, applied mathematics, engineering, or allied field; with experience in  (biological) physical modelling. 
 + at least 2 years of demonstrated practical experience with C++ for scientific software development;
 + good understanding of Object Oriented Programming;
 + proved coding ability and evidence of self-motivation and independence;
