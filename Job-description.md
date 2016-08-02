@@ -40,8 +40,11 @@ The successful applicant will work in the Brain Dynamics Group of Professor Pete
 
 If you learned to write excellent code for scientific research and love being challenged, we'd be happy to have a chat with you. 
 
-### Closing date: TBD 
+### Closing date: 31st August 2016
+
  
+### Contact: 
+Interested applicants please send a cover letter and a CV  to paula.sanz-leon@sydney.edu.au
 
 
  
