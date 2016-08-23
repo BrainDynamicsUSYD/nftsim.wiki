@@ -4,7 +4,7 @@ Complex Systems Group
 
 ARC Centre of Excellence for Integrative Brain Function
 
-Casual staff, up to 20h a week for 6 months. Remuneration package: from $43.88 up to $54.61 (loaded hourly rate) depending on qualifications.  Further offers available subject to progress and funding. 
+Casual staff, up to 20h a week for 6 months. Remuneration package: Level 5, Step 1 HEO according to the university pay scale for casual staff. Further offers available subject to progress and funding. 
 
 The successful applicant will work in the Brain Dynamics Group of Professor Peter Robinson in collaboration with Dr Paula Sanz-Leon to work on the development and further advancement of a scientific software to simulate the electrical activity of neural tissue. The numerical simulations of neural fields allow for the study of multiscale, emergent, nonlinear, and critical phenomena in the brain when theoretical analysis become intractable. The current code is already mature piece of software. However, it still needs refinement, exhaustive testing and detailed technical documentation. New features also need to be incorporated in the future.
 
