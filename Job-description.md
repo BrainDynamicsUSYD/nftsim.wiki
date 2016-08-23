@@ -38,13 +38,13 @@ The successful applicant will work in the Brain Dynamics Group of Professor Pete
 + Adding new functionality 
 + Write a general interface for Matlab
 
-If you learned to write excellent code for scientific research and love being challenged, we'd be happy to have a chat with you. 
+If you learned to write excellent code for scientific research and love being challenged, we'd be happy to hear about you. 
 
-### Closing date: 31st August 2016
+### The job offer will remain open until filled
 
  
 ### Contact: 
-Interested applicants please send a cover letter and a CV  to paula.sanz-leon@sydney.edu.au
+Interested applicants please send a cover letter and a CV  to cindy.guy@sydney.edu.au
 
 
  
