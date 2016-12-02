@@ -28,3 +28,5 @@ And finally, once you've checked and are satisfied with the results, to actually
     ```astyle --style=google --indent=spaces=2 src/main.cpp```
 
 # [cppcheck](http://cppcheck.sourceforge.net/)
+For a complete check, from the base neurofield directory run:  
+    ```cppcheck --verbose --enable=all --language=c++ --std=c++11 ./src/```
