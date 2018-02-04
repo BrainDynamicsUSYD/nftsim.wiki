@@ -12,5 +12,5 @@ Here's how to get started
 - Read through the user manual for more detailed information about configuration options, model specification, and the files that are included in the repository.
 - Try out the [Matlab analysis routines.](Matlab-analysis-routines)
 - Run more of the example configurations included in the `configs` folder.
-- [Only for Brain Dynamics Group members] Use NFTsim with the Robinson et. al. corticothalamic model by downloading [`corticothalamic-model`](https://github.com/BrainDynamicsUSYD/corticothalamic-model) and using the [included NeuroField functionality](https://github.com/BrainDynamicsUSYD/corticothalamic-model/wiki/NeuroField-helpers)
+- [Only for Brain Dynamics Group members] Use NFTsim with the Robinson et. al. corticothalamic model by downloading [`corticothalamic-model`](https://github.com/BrainDynamicsUSYD/corticothalamic-model).
 - Want to contribute to NFTsim? [Go here first.](How-to-contribute-code-to-NFTsim)
